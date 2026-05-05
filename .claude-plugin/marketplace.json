@@ -13,7 +13,31 @@
     {
       "name": "project-manager-skills",
       "description": "22 project manager skills: project kickoff, roadmap planning, sprint planning, OKR setting, budget management, risk management, scope management, dependency mapping, project metrics, status reporting, stakeholder management, communication planning, meeting facilitation, presentations, proposals, documentation, retrospectives, onboarding, change management, vendor evaluation, and requirements gathering",
-      "source": "./"
+      "source": "./",
+      "skills": [
+        "./skills/budget-management",
+        "./skills/change-management",
+        "./skills/communication-plan",
+        "./skills/dependency-mapping",
+        "./skills/documentation-writing",
+        "./skills/meeting-facilitation",
+        "./skills/okr-planning",
+        "./skills/project-context",
+        "./skills/project-kickoff",
+        "./skills/project-metrics",
+        "./skills/project-proposals",
+        "./skills/project-status-report",
+        "./skills/requirements-gathering",
+        "./skills/retrospective",
+        "./skills/risk-management",
+        "./skills/roadmap-planning",
+        "./skills/scope-management",
+        "./skills/sprint-planning",
+        "./skills/stakeholder-management",
+        "./skills/stakeholder-presentations",
+        "./skills/team-onboarding",
+        "./skills/vendor-evaluation"
+      ]
     }
   ]
 }

@@ -47,28 +47,28 @@ Skills reference each other and build on shared context. The `project-context` s
 <!-- SKILLS:START -->
 | Skill | Description |
 |-------|-------------|
-| [project-context](skills/project-context/) | Foundation skill. Create or update your project context document — goals, team, constraints, methodology. All other skills read this first. |
-| [project-kickoff](skills/project-kickoff/) | Plan and run a project kickoff — scope, brief, success criteria, RACI, and first-sprint setup. |
-| [roadmap-planning](skills/roadmap-planning/) | Build, structure, or update a project or product roadmap. |
-| [sprint-planning](skills/sprint-planning/) | Plan a sprint — goals, capacity, backlog refinement, and acceptance criteria. |
-| [okr-planning](skills/okr-planning/) | Write, structure, and track OKRs for a team or project. |
-| [budget-management](skills/budget-management/) | Track, forecast, and report on project budgets and cost variance. |
-| [risk-management](skills/risk-management/) | Build and maintain a risk register, assess likelihood/impact, and write mitigation plans. |
-| [scope-management](skills/scope-management/) | Handle scope creep, write change requests, and manage scope formally. |
-| [dependency-mapping](skills/dependency-mapping/) | Map blockers, critical path, and cross-team dependencies. |
-| [project-metrics](skills/project-metrics/) | Define KPIs, build dashboards, and set up project health reporting. |
-| [project-status-report](skills/project-status-report/) | Write a clear, structured weekly or monthly project status report. |
-| [stakeholder-management](skills/stakeholder-management/) | Identify and analyse stakeholders, build engagement plans, and manage expectations. |
-| [communication-plan](skills/communication-plan/) | Write a comms matrix, set cadence, and plan project communications. |
-| [meeting-facilitation](skills/meeting-facilitation/) | Write agendas, capture minutes, log decisions, and follow up on actions. |
-| [stakeholder-presentations](skills/stakeholder-presentations/) | Structure and write exec-ready decks and stakeholder presentations. |
-| [project-proposals](skills/project-proposals/) | Write project proposals, business cases, and project briefs. |
-| [documentation-writing](skills/documentation-writing/) | Write or improve project docs — specs, SOPs, runbooks, process guides. |
-| [retrospective](skills/retrospective/) | Run a retro using proven formats, capture learnings, and generate action items. |
-| [team-onboarding](skills/team-onboarding/) | Build onboarding plans, ramp docs, and new-joiner checklists. |
-| [change-management](skills/change-management/) | Plan and execute organisational or project change — adoption plans, resistance handling. |
-| [vendor-evaluation](skills/vendor-evaluation/) | Run a vendor evaluation — RFPs, scoring matrices, recommendation docs. |
-| [requirements-gathering](skills/requirements-gathering/) | Elicit and document requirements — user stories, acceptance criteria, and functional specs. |
+| [budget-management](skills/budget-management/) | When the user wants to create, track, forecast, or report on a project budget. Use when the user says "I need to track... |
+| [change-management](skills/change-management/) | When the user wants to plan for, manage, or drive adoption of project or organisational change. Use when the user says... |
+| [communication-plan](skills/communication-plan/) | When the user wants to plan project communications, set up a comms matrix, define cadence, or build a communications... |
+| [dependency-mapping](skills/dependency-mapping/) | When the user wants to map project dependencies, identify blockers, find the critical path, or surface cross-team... |
+| [documentation-writing](skills/documentation-writing/) | When the user wants to write or improve project documentation. Use when the user says "I need to write specs,"... |
+| [meeting-facilitation](skills/meeting-facilitation/) | When the user wants to plan, run, or document a meeting. Use when the user says "can you help me write an agenda," "I... |
+| [okr-planning](skills/okr-planning/) | When the user wants to write, structure, review, or track OKRs (Objectives and Key Results) for a team, project, or... |
+| [project-context](skills/project-context/) | Foundation skill. Use when the user wants to create or update their project context document. Also use when starting... |
+| [project-kickoff](skills/project-kickoff/) | When the user wants to plan or run a project kickoff, define project scope, create a project brief, set success... |
+| [project-metrics](skills/project-metrics/) | When the user wants to define, track, or report on project KPIs and health metrics. Use when the user says "how do we... |
+| [project-proposals](skills/project-proposals/) | When the user wants to write a project proposal, business case, project charter, or project brief to get something... |
+| [project-status-report](skills/project-status-report/) | When the user wants to write a project status report, weekly update, or monthly project summary. Use when the user says... |
+| [requirements-gathering](skills/requirements-gathering/) | When the user wants to gather, document, or refine project requirements. Use when the user says "I need to gather... |
+| [retrospective](skills/retrospective/) | When the user wants to run a retrospective, sprint retro, post-project debrief, or capture lessons learned. Use when... |
+| [risk-management](skills/risk-management/) | When the user wants to identify, assess, or manage project risks. Use when the user says "what could go wrong," "I need... |
+| [roadmap-planning](skills/roadmap-planning/) | When the user wants to build, structure, update, or present a project or product roadmap. Use when the user says "I... |
+| [scope-management](skills/scope-management/) | When the user wants to manage scope changes, handle scope creep, write a change request, or formally document a scope... |
+| [sprint-planning](skills/sprint-planning/) | When the user wants to plan a sprint, run backlog refinement, set sprint goals, assign capacity, or create a sprint... |
+| [stakeholder-management](skills/stakeholder-management/) | When the user wants to identify, analyse, engage, or manage project stakeholders. Use when the user says "who are the... |
+| [stakeholder-presentations](skills/stakeholder-presentations/) | When the user wants to create, structure, or plan a presentation for stakeholders, executives, board, or sponsors. Use... |
+| [team-onboarding](skills/team-onboarding/) | When the user wants to build an onboarding plan for a new team member or teams joining a project. Use when the user... |
+| [vendor-evaluation](skills/vendor-evaluation/) | When the user wants to evaluate, select, or compare vendors or solutions for a project. Use when the user says "I need... |
 <!-- SKILLS:END -->
 
 ## Installation
