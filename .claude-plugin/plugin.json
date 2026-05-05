@@ -1,0 +1,12 @@
+{
+  "name": "project-manager-skills",
+  "description": "Project manager skills for AI agents — planning, execution, stakeholder management, communication, and team leadership",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sofia Torchia"
+  },
+  "homepage": "https://github.com/SofiaDT/projectmanagerskills",
+  "repository": "https://github.com/SofiaDT/projectmanagerskills",
+  "license": "MIT",
+  "skills": "./skills"
+}

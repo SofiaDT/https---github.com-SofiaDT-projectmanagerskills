@@ -1,0 +1,19 @@
+{
+  "name": "projectmanagerskills",
+  "owner": {
+    "name": "Sofia Torchia",
+    "url": "https://github.com/SofiaDT"
+  },
+  "metadata": {
+    "description": "Project manager skills for AI agents — planning, stakeholder management, execution, communication, and team leadership",
+    "version": "1.0.0",
+    "repository": "https://github.com/SofiaDT/projectmanagerskills"
+  },
+  "plugins": [
+    {
+      "name": "project-manager-skills",
+      "description": "22 project manager skills: project kickoff, roadmap planning, sprint planning, OKR setting, budget management, risk management, scope management, dependency mapping, project metrics, status reporting, stakeholder management, communication planning, meeting facilitation, presentations, proposals, documentation, retrospectives, onboarding, change management, vendor evaluation, and requirements gathering",
+      "source": "./"
+    }
+  ]
+}
